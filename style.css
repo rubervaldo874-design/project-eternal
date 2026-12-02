@@ -1,0 +1,294 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(19, 19, 19);
+    color: white;
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+}
+
+
+/* BARRA DE NAVEGAÇÃO */
+
+.navbar {
+    width: 100%;
+    height: 77px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 9%;
+    border-bottom: 1px solid #1b1b1b;
+    background-color:#050505;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: white;
+    font-size: 25px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 75px;
+    height: 60px;
+
+    object-fit: contain;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    font-size: 13px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+
+/* SEÇÃO PRINCIPAL */
+
+.hero {
+    min-height: calc(100vh - 85px);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 0 15%;
+    position: relative;
+    overflow: hidden;
+}
+
+/* EFEITO DE LUZ NO FUNDO */
+
+.hero::before {
+    content: "";
+
+    position: absolute;
+    width: 500px;
+    height: 500px;
+
+    background: #7da8ff;
+    filter: blur(180px);
+    opacity: 0.25;
+
+    top: 15%;
+    left: 30%;
+
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    color:rgb(255, 255, 255);
+}
+
+.subtitle {
+    color: #e2e2e2;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 5px;
+}
+
+
+/* TÍTULO */
+
+.hero h1 {
+    font-size: clamp(55px, 8vw, 105px);
+    font-weight: 800;
+    line-height: 1.05;
+
+    margin-top: 25px;
+    letter-spacing: -5px;
+}
+
+.hero h1 span {
+    color:#c5c5c5;
+}
+
+.p {
+    color:#FFD700;
+}
+
+.suporte{ color:rgb(214, 214, 214);
+}
+
+.seta{ color:rgb(214, 214, 214);
+}
+
+/* DESCRIÇÃO */
+
+.hero-content p {
+    color: #ffffff;
+    font-size: 17px;
+    margin-top: 25px;
+}
+
+
+/* BOTÕES */
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    padding: 16px 24px;
+
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: rgb(255, 255, 255);
+    color: black;
+    border:1px solid black;
+}
+
+.btn-primary:hover {
+    background: #cccccc;
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    background: #4d01ff;
+    color: white;
+    border: 1px solid #4d01ff;
+}
+
+.btn-secondary:hover {
+    background: #27027c;
+    border-color: #27027c;
+    transform: translateY(-3px);
+}
+
+
+/* RODAPÉ DA ÁREA PRINCIPAL */
+
+.hero-footer {
+    position: absolute;
+    bottom: 35px;
+    left: 9%;
+    right: 9%;
+
+    display: flex;
+    justify-content: space-between;
+
+    color: #c0c0c0;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* RODAPÉ GERAL */
+
+.footer {
+    background: #050505;
+    border-top: 1px solid #1b1b1b;
+
+    padding: 30px 15px;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    color: #818181;
+    font-size: 11px;
+}
+
+.heart {
+    color: #ffffff;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 0 6%;
+        height: 75px;
+        color: #050505;
+    }
+
+    .logo {
+        font-size: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: calc(100vh - 70px);
+        padding: 0 8%;
+    }
+
+    .hero h1 {
+        font-size: 58px;
+        letter-spacing: -3px;
+    }
+
+    .buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .hero-footer {
+        left: 8%;
+        right: 8%;
+        font-size: 8px;
+        gap: 15px;
+    }
+
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
